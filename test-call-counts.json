@@ -1075,6 +1075,7 @@
     "test/provider-morse.test.ts": {"fs":0,"spawn":0},
     "test/provider-nodecode.test.ts": {"fs":0,"spawn":0},
     "test/provider-openai.test.ts": {"fs":0,"spawn":0},
+    "test/provider-opper.test.ts": {"fs":0,"spawn":0},
     "test/provider-orcarouter.test.ts": {"fs":0,"spawn":0},
     "test/provider-runcrate.test.ts": {"fs":0,"spawn":0},
     "test/provider-timeout.test.ts": {"fs":0,"spawn":0},

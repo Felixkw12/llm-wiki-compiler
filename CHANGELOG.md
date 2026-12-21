@@ -17,6 +17,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- **Opper provider.** `LLMWIKI_PROVIDER=opper` sends chat and tool calls to
+  Opper's OpenAI-compatible gateway using `OPPER_API_KEY`, with `glm-5.3` as
+  the default model. `LLMWIKI_MODEL` overrides it. Embeddings are not wired up
+  for Opper in llmwiki; disable embedding refreshes or choose a separate
+  embedding provider.
 - **Hopscotch provider.** `LLMWIKI_PROVIDER=hopscotch` sends chat and tool calls
   to Hopscotch's OpenAI-compatible router using `HOPSCOTCH_API_KEY`, with
   `z-ai/glm-5.3` as the default model. `LLMWIKI_MODEL` overrides it. Hopscotch
